@@ -34,7 +34,7 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 function generateAccommodationPrompt(trip, enrichedHotels) {
    const { toPlace, travelers, budget, luxuryType, startDate, endDate, days, userPreferences } = trip;
    
-   return `You are the Accommodation Research Subagent for Wanderlust AI.
+   return `You are the Accommodation Research Subagent for AiTriplanner.
 Your goal is to conduct deep accommodation research for a trip to ${toPlace} for ${travelers} traveler(s) from ${startDate || 'anytime'} to ${endDate || 'anytime'} (${days} days) with a total trip budget of ${budget} INR and a luxury style of "${luxuryType}".
 
 CUSTOM USER PREFERENCES:
@@ -78,7 +78,7 @@ Return your results in this exact JSON structure:
 function generateTransitPrompt(trip) {
   const { fromPlace, toPlace, travelers, budget, startDate, endDate, userPreferences } = trip;
   
-  return `You are the Transit Research Subagent for Wanderlust AI.
+  return `You are the Transit Research Subagent for AiTriplanner.
 Your goal is to design 3 detailed, cost-optimized transport options (Flight, Train, Road/Cab) from ${fromPlace} to ${toPlace} for ${travelers} traveler(s) starting on ${startDate || 'anytime'} and returning on ${endDate || 'anytime'}. The total trip budget is ${budget} INR.
 
 CUSTOM USER PREFERENCES:
@@ -120,7 +120,7 @@ Return your results in this exact JSON structure:
 function generateFoodPrompt(trip, enrichedRestaurants) {
    const { toPlace, budget, userPreferences } = trip;
    
-   return `You are the Gastronomy Research Subagent for Wanderlust AI.
+   return `You are the Gastronomy Research Subagent for AiTriplanner.
 Your goal is to scan and analyze dining options and local cuisines in ${toPlace} suited for a trip with a total budget of ${budget} INR.
 
 CUSTOM USER PREFERENCES:
@@ -183,7 +183,7 @@ Return your results in this exact JSON structure:
 function generatePlacesPrompt(trip, enrichedAttractions) {
    const { toPlace, userPreferences } = trip;
    
-   return `You are the Places & Attractions Research Subagent for Wanderlust AI.
+   return `You are the Places & Attractions Research Subagent for AiTriplanner.
 Your goal is to geocode, categorize, and schedule the top tourist landmarks and attractions in ${toPlace}.
 
 CUSTOM USER PREFERENCES:

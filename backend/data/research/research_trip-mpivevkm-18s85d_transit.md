@@ -26,7 +26,7 @@ To ensure high fidelity, the following portals were simulated to retrieve curren
 ### 2. Train (IRCTC)
 - **Pros:** Most balanced cost-to-comfort ratio, scenic Konkan route.
 - **Cons:** Slower than flights, requires early booking due to high demand in April.
-- **Verdict:** Recommended for the 'Wanderlust' experience.
+- **Verdict:** Recommended for the 'AiTriplanner' experience.
 
 ### 3. Road/Bus (RedBus/MMT)
 - **Pros:** Most budget-friendly, flexible drop-off points.

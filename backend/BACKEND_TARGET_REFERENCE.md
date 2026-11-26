@@ -1,5 +1,5 @@
 # Backend Target Reference
-Wanderlust AI Travel Planner — canonical backend blueprint.
+AiTriplanner Travel Planner — canonical backend blueprint.
 
 ## 1. Target Architecture (from design reference)
 

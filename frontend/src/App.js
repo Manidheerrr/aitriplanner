@@ -183,7 +183,7 @@ function LoadingScreen({ error, tripMeta = {} }) {
   return (
     <div className="loading-screen">
       <div className="loading-content" style={{ width: 'min(90vw, 560px)' }}>
-        <div className="loading-wordmark">Wanderlust</div>
+        <div className="loading-wordmark">AiTriplanner</div>
         
         <div className="loading-ring-container">
           <svg className="loading-ring" viewBox="0 0 120 120">

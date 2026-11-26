@@ -474,7 +474,7 @@ ${itineraryLines}
 Please review and let me know if you want any more changes.
 
 Best regards,
-Wanderlust — Your AI Travel Planner Assistant
+AiTriplanner — Your AI Travel Planner Assistant
   `.trim();
 }
 

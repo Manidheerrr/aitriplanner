@@ -167,7 +167,7 @@ export default function LandingPage({ onPlanTrip }) {
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.6 }}
             >
-              Wanderlust
+              AiTriplanner
             </motion.span>
           </div>
           <motion.div
@@ -434,7 +434,7 @@ export default function LandingPage({ onPlanTrip }) {
 
           {/* Footer */}
           <footer className="landing-footer">
-            <p>© {new Date().getFullYear()} Wanderlust AI Travel Co. Crafted for bespoke journeys.</p>
+            <p>© {new Date().getFullYear()} AiTriplanner Crafted for bespoke journeys.</p>
           </footer>
         </div>
       </motion.div>

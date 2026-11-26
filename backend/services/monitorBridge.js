@@ -2,7 +2,7 @@
  * MONITOR BRIDGE
  *
  * Tiny fire-and-forget helper that emits planning events to the
- * separate Wanderlust Monitor server (port 3001) over HTTP.
+ * separate AiTriplanner Monitor server (port 3001) over HTTP.
  *
  * If the monitor is offline, the call silently fails — no impact on
  * the planning flow.

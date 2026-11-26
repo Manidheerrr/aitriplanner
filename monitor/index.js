@@ -1,5 +1,5 @@
 /**
- * Wanderlust Monitor Server
+ * AiTriplanner Monitor Server
  *
  * Lightweight sidecar: receives planning events from backend over HTTP POST /event
  * and streams them to connected browser sessions via WebSocket.
@@ -104,7 +104,7 @@ wss.on('connection', (ws) => {
 
 const PORT = Number(process.env.MONITOR_PORT || 3001);
 server.listen(PORT, () => {
-  console.log(`\n  🔭 Wanderlust Monitor  http://localhost:${PORT}`);
+  console.log(`\n  🔭 AiTriplanner Monitor  http://localhost:${PORT}`);
   console.log(`     WebSocket endpoint  ws://localhost:${PORT}`);
   console.log(`     HTTP events         POST http://localhost:${PORT}/event\n`);
 });

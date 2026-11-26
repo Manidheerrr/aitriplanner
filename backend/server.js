@@ -105,7 +105,7 @@ process.on('unhandledRejection', (reason, promise) => {
 
 const server = app.listen(PORT, () => {
   console.log([
-    'Wanderlust API server is running',
+    'AiTriplanner API server is running',
     `Server: http://localhost:${PORT}`,
     'Travel API: /api/travel/*',
     'Agent API: /api/agent/*',

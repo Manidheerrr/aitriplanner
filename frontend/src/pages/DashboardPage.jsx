@@ -352,7 +352,7 @@ export default function DashboardPage({
           </button>
           <div className="brand-header nav-brand">
             <Sparkles className="brand-icon" size={20} />
-            <span className="brand-name">Wanderlust</span>
+            <span className="brand-name">AiTriplanner</span>
           </div>
         </div>
       </div>
@@ -1064,7 +1064,7 @@ export default function DashboardPage({
               <div className="co-pilot-drawer-header">
                 <div className="co-pilot-header-title">
                   <Bot size={20} className="co-pilot-icon" />
-                  <h3>Wanderlust Co-Pilot</h3>
+                  <h3>AiTriplanner Co-Pilot</h3>
                 </div>
                 <button 
                   className="co-pilot-drawer-close"

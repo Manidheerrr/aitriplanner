@@ -1,4 +1,4 @@
-# Wanderlust AI Travel Planner - Architecture Documentation
+# AiTriplanner Travel Planner - Architecture Documentation
 
 ## Table of Contents
 1. [Overview](#overview)
@@ -14,11 +14,11 @@
 
 ## Overview
 
-Wanderlust AI is a comprehensive travel planning application that uses AI agents to create personalized travel itineraries. The system combines multiple travel data providers, RAG (Retrieval-Augmented Generation) for context, and a ReAct pattern-based agent system for interactive travel plan management.
+AiTriplanner is a comprehensive travel planning application that uses AI agents to create personalized travel itineraries. The system combines multiple travel data providers, RAG (Retrieval-Augmented Generation) for context, and a ReAct pattern-based agent system for interactive travel plan management.
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                        WANDERLUST AI SYSTEM                      │
+│                        AiTriplanner SYSTEM                      │
 ├─────────────────────────────────────────────────────────────────┤
 │  Frontend (React)   │  Backend (Node.js)   │  Data Providers   │
 │                     │                      │                   │
@@ -550,7 +550,7 @@ data: {"type": "final", "content": "I've added 5 more restaurant options..."}
 
 ## Summary
 
-Wanderlust AI is structured as a modern full-stack application with:
+AiTriplanner is structured as a modern full-stack application with:
 
 - **Frontend**: React SPA with three main views (landing, dashboard, agent chat)
 - **Backend**: Express server with SSE streaming for real-time agent interaction
