@@ -1,4 +1,4 @@
-# 🌍 Wanderlust AI - Smart Travel Planner
+# 🌍 AiTriplanner - Smart Travel Planner
 
 An AI-powered travel planning application that creates personalized itineraries based on your preferences, budget, and luxury level.
 
